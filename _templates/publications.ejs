@@ -1,0 +1,48 @@
+<%
+// Tip: the "equals" tag inserts raw HTML, the "minus" tag inserts escaped text.
+// Layout for one section of the Research page. You normally never need to
+// edit this file: add or change papers in data/publications.yml instead.
+
+const me = "Pradella, L.";   // your name as it appears in author lists; bolded automatically
+
+const esc = (s) => String(s ?? "")
+  .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+  .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const authorList = (a) => esc(a).split(esc(me)).join(`<strong class="pub-me">${esc(me)}</strong>`);
+
+const buttons = [
+  ["url", "Paper"], ["preprint", "Preprint"], ["pdf", "PDF"],
+  ["osf", "OSF"], ["data", "Data"], ["code", "Code"]
+];
+%>
+```{=html}
+<div class="pub-list list">
+<% items.forEach((item) => {
+     const absId = "abs-" + String(item.title).toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 60);
+     const links = buttons.filter(([key]) => item[key]);
+%>
+  <article class="pub" <%= metadataAttrs(item) %>>
+    <p class="pub-title"><%- item.title %></p>
+    <p class="pub-meta">
+      <span class="pub-authors"><%= authorList(item.authors) %></span><% if (item.year) { %> (<%- item.year %>)<% } %><%= (item.year || !String(item.authors).endsWith(".")) ? "." : "" %>
+      <% if (item.venue) { %><em class="pub-venue"><%- item.venue %></em><% if (item.details) { %>, <%- item.details %><% } %>.<% } %>
+      <% if (item.status) { %><span class="pub-status"><%- item.status %></span><% } %>
+      <% if (item.note) { %><span class="pub-note">(<%- item.note %>)</span><% } %>
+    </p>
+    <% if (item.abstract || links.length) { %>
+    <div class="pub-actions">
+      <% if (item.abstract) { %>
+      <button type="button" class="pub-btn pub-abs-btn" aria-expanded="false" aria-controls="<%- absId %>">Abstract</button>
+      <% } %>
+      <% links.forEach(([key, label]) => { %>
+      <a class="pub-btn" href="<%- item[key] %>" target="_blank" rel="noopener"><%- label %> <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+      <% }) %>
+    </div>
+    <% } %>
+    <% if (item.abstract) { %>
+    <div class="pub-abstract" id="<%- absId %>"><%- item.abstract %></div>
+    <% } %>
+  </article>
+<% }) %>
+</div>
+```

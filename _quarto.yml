@@ -3,6 +3,7 @@ project:
   output-dir: docs    # for publishing via github pages (don't forget to add the .nojekyll file to the docs)
   
 website:
+  title: "Lea Pradella"
   navbar:
     right:
       - href: index.qmd
@@ -20,11 +21,8 @@ website:
   
 format:
   html:
-    theme: lux
-    linkcolor: "#0096C7"
-    css: 
-    - styles.css
-    - academicons.css
+    theme: [cosmo, theme.scss]   # the "modern" look: colours and fonts live in theme.scss
+    css: fonts/fonts.css         # the Inter font, served from this site
     #toc: true
 
 editor: visual

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Teaching</title>
+<title>Teaching – Lea Pradella</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -20,6 +20,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -30,6 +31,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -38,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-55cfe8ae90cebc4a0f175203b4968b0b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4fab47e615fab4f37ed0df9cdea76fe0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -66,10 +69,38 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-courses .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-programme','listing-institution','listing-semester','listing-language','listing-roles',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-title","listing-programme","listing-institution","listing-semester","listing-language","listing-roles"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-courses'] = new List('listing-courses', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 
 
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="academicons.css">
+<link rel="stylesheet" href="fonts/fonts.css">
 </head>
 
 <body class="nav-fixed fullcontent">
@@ -78,6 +109,11 @@ ul.task-list li input[type="checkbox"] {
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Lea Pradella</span>
+    </a>
+  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
@@ -94,7 +130,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./dissertation.html"> 
-<span class="menu-text">dissertation</span></a>
+<span class="menu-text">Dissertation</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./cv.html"> 
@@ -140,32 +176,43 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div style="font-size: 80%;">
-<hr>
-<p><span style="color:black;">Applied Quantitative Research and Journalistic Practice</span><br>
-<em>Erasmus Mundus Master of Arts Programme in Journalism, Media and Globalisation, Aarhus University and Danish School of Media and Journalism, Spring 2025 &amp; 2026</em></p>
-<ul>
-<li>Lecturer and Seminar Instructor</li>
-<li>Course Design and Curriculum Development</li>
-<li>Language: English</li>
-</ul>
-<hr>
-<p><span style="color:black;">The Psychology of Political Hostility</span><br>
-<em>MSc Political Science, Aarhus University, Fall 2022</em></p>
-<ul>
-<li>Seminar Instructor</li>
-<li>Course Design and Curriculum Development</li>
-<li>Language: English</li>
-</ul>
-<hr>
-<p><span style="color:black;">Introduction to Quantitative Methods (Metode II)</span><br>
-<em>BA Programme in Political Science, Aarhus University, Spring 2022</em></p>
-<ul>
-<li>Instructor for Exercise Classes accompanying the Main Lecture</li>
-<li>Language: Danish</li>
-</ul>
-<hr>
+<!-- Your courses now live in data/teaching.yml: add or edit them there. -->
+<div id="listing-courses" class="quarto-listing quarto-listing-container-custom">
+<div class="teach-list list">
+
+  <article class="teach" data-index="0">
+    <p class="teach-title">Applied Quantitative Research and Journalistic Practice</p>
+    <p class="teach-meta">Erasmus Mundus Master of Arts Programme in Journalism, Media and Globalisation, Aarhus University and Danish School of Media and Journalism, Spring 2025 &amp; 2026</p>
+    <ul class="teach-roles">
+      <li>Lecturer and Seminar Instructor</li><li>Course Design and Curriculum Development</li>
+      <li class="teach-lang">Language: English</li>
+    </ul>
+  </article>
+
+  <article class="teach" data-index="1">
+    <p class="teach-title">The Psychology of Political Hostility</p>
+    <p class="teach-meta">MSc Political Science, Aarhus University, Fall 2022</p>
+    <ul class="teach-roles">
+      <li>Seminar Instructor</li><li>Course Design and Curriculum Development</li>
+      <li class="teach-lang">Language: English</li>
+    </ul>
+  </article>
+
+  <article class="teach" data-index="2">
+    <p class="teach-title">Introduction to Quantitative Methods (Metode II)</p>
+    <p class="teach-meta">BA Programme in Political Science, Aarhus University, Spring 2022</p>
+    <ul class="teach-roles">
+      <li>Instructor for Exercise Classes accompanying the Main Lecture</li>
+      <li class="teach-lang">Language: Danish</li>
+    </ul>
+  </article>
+
 </div>
+<div class="listing-no-matching d-none">
+No matching items
+</div>
+</div>
+
 
 
 

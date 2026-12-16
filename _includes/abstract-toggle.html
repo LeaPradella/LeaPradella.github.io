@@ -1,0 +1,10 @@
+<script>
+// Opens and closes the "Abstract" boxes on the Research page.
+document.addEventListener("click", (e) => {
+  const btn = e.target.closest(".pub-abs-btn");
+  if (!btn) return;
+  const box = document.getElementById(btn.getAttribute("aria-controls"));
+  const open = box.classList.toggle("show");
+  btn.setAttribute("aria-expanded", open ? "true" : "false");
+});
+</script>

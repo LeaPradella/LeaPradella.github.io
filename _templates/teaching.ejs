@@ -1,0 +1,17 @@
+<%
+// Layout for the Teaching page. Edit courses in data/teaching.yml instead.
+%>
+```{=html}
+<div class="teach-list list">
+<% items.forEach((item) => { %>
+  <article class="teach" <%= metadataAttrs(item) %>>
+    <p class="teach-title"><%- item.title %></p>
+    <p class="teach-meta"><%- [item.programme, item.institution, item.semester].filter(Boolean).join(", ") %></p>
+    <ul class="teach-roles">
+      <% (item.roles || []).forEach((r) => { %><li><%- r %></li><% }) %>
+      <% if (item.language) { %><li class="teach-lang">Language: <%- item.language %></li><% } %>
+    </ul>
+  </article>
+<% }) %>
+</div>
+```

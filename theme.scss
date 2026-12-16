@@ -1,0 +1,139 @@
+/*-- scss:defaults --*/
+// =====================================================================
+//  Look: MODERN (built on Quarto's "cosmo" theme)
+//  Crisp and contemporary: white menu bar, bold normal-case headings, compact sans-serif (Inter), more white space. Feels like a lab or project site.
+//  Use with:  theme: [cosmo, theme.scss]   and   css: fonts/fonts.css
+//  Change the colours here once and they change everywhere.
+// =====================================================================
+$accent:        #0096C7;   // your blue: borders, highlights
+$accent-text:   #007CA4;   // darker shade of your blue for link text (readable)
+$text:          #1f2328;
+$muted:         #59636e;
+$font-family-sans-serif: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+$body-color:     $text;
+$headings-color: #0d1117;
+$headings-font-weight: 700;
+$link-color:     $accent-text;
+$link-decoration: none;
+$link-hover-decoration: underline;
+$navbar-bg:      #ffffff;
+$navbar-fg:      #1f2328;
+$navbar-hl:      $accent-text;
+$text-muted:     $muted;
+$font-size-base: 1rem;
+$line-height-base: 1.65;
+$web-font-path:  false;
+
+/*-- scss:rules --*/
+
+// ---------- Typography and menu bar (this look) -----------------------
+body { letter-spacing: -.003em; }
+h1, h2, h3, h4, h5, h6 { letter-spacing: -.015em; text-transform: none; }
+.title { font-size: 2.2rem; font-weight: 800; }
+main h2 { font-size: 1.35rem; margin-top: 2.6rem; }
+main h2 .fa, main h2 svg, main h2 i, main h4 i { color: $accent; }
+main h3 { font-size: 1.2rem; }
+main h4 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .06em; color: $muted; }
+.navbar { border-bottom: 1px solid #e6e8eb; box-shadow: none; }
+.navbar .nav-link { font-weight: 500; }
+.navbar-title { font-weight: 700; letter-spacing: -.01em; }
+.nav-link.active { box-shadow: inset 0 -2px 0 $accent; }
+.about-entity .title { font-weight: 800; }
+
+// ---------- Publications (data layout) ---------------------------------
+.pub {
+  padding: 1rem 0 1.1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, .07);
+  &:last-child { border-bottom: none; }
+  p { margin-bottom: .25rem; }
+}
+.pub-title { font-weight: 600; font-size: 1.03rem; color: $headings-color; line-height: 1.45; }
+.pub-meta { color: $muted; font-size: .93rem; }
+.pub-me { color: $headings-color; }
+.pub-venue { color: $text; }
+.pub-status {
+  display: inline-block;
+  font-size: .78rem;
+  padding: .05rem .55rem;
+  margin-left: .15rem;
+  border-radius: 999px;
+  background: rgba($accent, .1);
+  color: $accent-text;
+}
+.pub-actions { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .55rem; }
+.pub-btn {
+  font-family: $font-family-sans-serif;
+  font-size: .72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  line-height: 1;
+  padding: .45rem .8rem;
+  color: $text;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, .2);
+  border-radius: 999px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color .15s, color .15s;
+  .bi { font-size: .65rem; margin-left: .2rem; }
+  &:hover, &:focus-visible, &[aria-expanded="true"] { color: $accent-text; border-color: $accent; text-decoration: none; }
+}
+.pub-abs-btn::after { content: " +"; }
+.pub-abs-btn[aria-expanded="true"]::after { content: " \2212"; }
+.pub-abstract {
+  display: none;
+  margin-top: .75rem;
+  padding: .9rem 1.1rem;
+  background: #f7f7f7;
+  border-left: 3px solid $accent;
+  font-size: .93rem;
+  line-height: 1.65;
+  &.show { display: block; }
+}
+
+// ---------- Teaching (data layout) -------------------------------------
+.teach { padding: 1.1rem 0; border-bottom: 1px solid rgba(0, 0, 0, .07); &:last-child { border-bottom: none; } p { margin-bottom: .2rem; } }
+.teach-title { font-weight: 600; font-size: 1.03rem; color: $headings-color; }
+.teach-meta { color: $muted; font-style: italic; font-size: .93rem; }
+.teach-roles { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .93rem; }
+.teach-lang { color: $muted; }
+
+// ---------- Page-layout sites: soften the old abstract boxes -----------
+.callout.callout-style-simple { border-left-color: $accent !important; }
+.callout-note .callout-title-container { color: $headings-color; }
+
+// ---------- Home page (about: trestles) ------------------------------
+.quarto-about-trestles .about-contents h3 { margin-top: 0; }
+.about-entity .about-link {
+  color: $text !important;
+  &:hover { border-color: $accent !important; color: $accent-text !important; }
+}
+@media (max-width: 991.98px) {          // phones: icons in one compact row
+  div.quarto-about-trestles .about-entity .about-links { flex-direction: row; flex-wrap: wrap; justify-content: center; column-gap: .6em; }
+  div.quarto-about-trestles .about-entity .about-link { font-size: 1.05em; padding: .35em .6em; }
+}
+
+// ---------- Misc -------------------------------------------------------
+.about-contents .lead, main .lead:not(.subtitle) { font-size: 1.15rem; color: $headings-color; border-left: 3px solid $accent; padding-left: .9rem; margin: 1.2rem 0; }
+.about-entity .subtitle { font-size: .9rem; color: $muted; line-height: 1.7; border: 0; padding: 0; margin: 0; }
+.dissertation-cover { max-width: 280px; box-shadow: 0 4px 18px rgba(0, 0, 0, .12); }
+.quarto-listing-filter, .quarto-listing-sort, .listing-no-matching { display: none; }
+main a:not(.btn):not(.pub-btn):not(.about-link) {
+  text-decoration: underline;
+  text-decoration-color: rgba($accent, .35);
+  text-underline-offset: 3px;
+  &:hover { text-decoration-color: $accent-text; }
+}
+
+// ---------- Dissertation page ------------------------------------------
+.diss-cover img, img.diss-cover { width: 100%; max-width: 300px; box-shadow: 0 6px 24px rgba(0,0,0,.15); border-radius: 2px; }
+.diss-award { display: inline-flex; gap: .5rem; align-items: baseline; background: rgba($accent, .08); border-left: 3px solid $accent; padding: .6rem .9rem; border-radius: 4px; font-size: .95rem; margin: .4rem 0 1rem; }
+.diss-award .fa, .diss-award svg { color: $accent-text; }
+.diss-award p { margin: 0; }
+.diss-kicker { text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; font-weight: 600; color: $muted; }
+
+.diss-hero { align-items: center; margin-bottom: 2.2rem; }
+.diss-hero-text h2 { font-size: 1.9rem; line-height: 1.25; margin: .3rem 0 1rem; border: 0; }
+.diss-summary { max-width: 46rem; font-size: 1.05rem; line-height: 1.75; border-top: 1px solid #e6e8eb; padding-top: 1.6rem; }
+@media (max-width: 767.98px) { .diss-cover img, img.diss-cover { max-width: 220px; } }

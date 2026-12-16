@@ -1,11 +1,11 @@
 ---
-title: "<span style='font-size: 18px;'>Lea Pradella, PhD</span>"
-subtitle: "<span style='font-size: 14px;'>Building 1340, Room 136<br>Barholins Allé 7<br>8000 Aarhus C, DK</span>"
+title: "Lea Pradella, PhD"
+pagetitle: "Lea Pradella"
+subtitle: "Building 1340, Room 136<br>Bartholins Allé 7<br>8000 Aarhus C, DK"
 image: picture.jpg
 
 format:
   html:
-    css: styles.css
     link-external-newwindow: true
 
 page-layout: full
@@ -15,46 +15,44 @@ about:
   image-shape: round
   links:
     - icon: envelope
-      href: "mailto:lea.pradella@ps.au.dk" 
-    - text: "{{< ai google-scholar >}}"
+      text: "<span class='visually-hidden'>Email</span>"
+      href: "mailto:lea.pradella@ps.au.dk"
+    - text: "{{< ai google-scholar title=\"Google Scholar\" >}}"
       href: https://scholar.google.dk/citations?user=o2uT3hgAAAAJ&hl=en
-    - text: "{{< ai osf >}}"
+    - text: "{{< ai osf title=\"OSF\" >}}"
       href: https://osf.io/p9ard
-    - text: "{{< ai orcid >}}"
+    - text: "{{< ai orcid title=\"ORCID\" >}}"
       href: https://orcid.org/0000-0001-7250-5874
-    - text: "<img src='icons/bluesky-brands-solid.svg' width='20' height='20'>"
+    - text: "<svg viewBox='0 0 512 512' width='1em' height='1em' fill='currentColor' aria-hidden='true'><path d='M111.8 62.2C170.2 105.9 233 194.7 256 242.4c23-47.6 85.8-136.4 144.2-180.2c42.1-31.6 110.3-56 110.3 21.8c0 15.5-8.9 130.5-14.1 149.2C478.2 298 412 314.6 353.1 304.5c102.9 17.5 129.1 75.5 72.5 133.5c-107.4 110.2-154.3-27.6-166.3-62.9l0 0c-1.7-4.9-2.6-7.8-3.3-7.8s-1.6 3-3.3 7.8l0 0c-12 35.3-59 173.1-166.3 62.9c-56.5-58-30.4-116 72.5-133.5C100 314.6 33.8 298 15.7 233.1C10.4 214.4 1.5 99.4 1.5 83.9c0-77.8 68.2-53.4 110.3-21.8z'/></svg><span class='visually-hidden'>Bluesky</span>"
       href: https://bsky.app/profile/leapradella.bsky.social
     - icon: github
+      text: "<span class='visually-hidden'>GitHub</span>"
       href: https://github.com/LeaPradella
 ---
 
-::::::: {style="font-size: 85%;"}
 ### Hello!
 
-::: justify
-My name is Lea Pradella, I am a [Postdoctoral Researcher]{style="color:black;"} at the [Department of Political Science](https://ps.au.dk/en/) at [Aarhus University](https://international.au.dk/), Denmark.
+My name is Lea Pradella, I am a **Postdoctoral Researcher** at the [Department of Political Science](https://ps.au.dk/en/) at [Aarhus University](https://international.au.dk/), Denmark.
 
-[I study how people in democratic societies talk to one another about politics, both online and offline.]{style="color:black;"} My research examines the psychological and communicative processes that shape how citizens perceive, interpret, and respond to one another during political discussions. In particular, I investigate the conditions under which these interactions become hostile and polarized, as well as the factors that make constructive and cooperative dialogue possible. 
+::: lead
+I study how people in democratic societies talk to one another about politics, both online and offline.
+:::
 
-[My PhD Dissertation]{style="color:black;"} "[Understanding the Other Side: Empathy Across The Political Divide](https://politica.dk/fileadmin/politica/Dokumenter/Afhandlinger/lea_pradella.pdf)" investigated the causes and consequences of empathy in interactions between political opponents. It was awarded the [[Best Dissertation Prize]{style="color:black;"}](https://international.au.dk/about/profile/honorary-awards-and-grants/aarhus-university-research-foundation-phd-prizes) from the Aarhus University Research Foundation in 2025.
+My research examines the psychological and communicative processes that shape how citizens perceive, interpret, and respond to one another during political discussions. In particular, I investigate the conditions under which these interactions become hostile and polarized, as well as the factors that make constructive and cooperative dialogue possible.
+
+My PhD Dissertation "[Understanding the Other Side: Empathy Across The Political Divide](https://politica.dk/fileadmin/politica/Dokumenter/Afhandlinger/lea_pradella.pdf)" investigated the causes and consequences of empathy in interactions between political opponents. It was awarded the [Best Dissertation Prize](https://international.au.dk/about/profile/honorary-awards-and-grants/aarhus-university-research-foundation-phd-prizes) from the Aarhus University Research Foundation in 2025.
 
 In my research, I rely on quantitative methods with a particular focus on experimental designs. I am also expanding my expertise in quantitative text analysis and increasingly integrate qualitative methods into my work.
 
-[As a postdoc, I am currently involved in two major research projects:]{style="color:black;"}
+As a postdoc, I am currently involved in two major research projects:
 
-::::: {style="font-size: 95%;"}
 1.  [Research on Online Political Hostility (ROPH) Project](https://ps.au.dk/forskning/forskningsprojekter/research-on-online-political-hostility), where we investigate causes, consequences and counter-strategies of online political hostility.
 2.  [Partisan Peer Pressure and Affective Polarization (PEERPOL) Project](https://ps.au.dk/en/current/allnews/news/artikel/dff-bevilling-paa-62-millioner-kroner-til-troels-boeggild), where we investigate how peer-to-peer conversations shape political and affective polarization.
-:::::
 
-:::
+**If you are interested in my research or a potential collaboration, please reach out!**
 
-<strong style="color:black;">If you are interested in my research or a potential collaboration, please reach out!</strong>
-
-<br>
-
-::::: grid
-::: g-col-6
+::::: {.grid .mt-4}
+::: {.g-col-12 .g-col-md-6}
 ##### {{< fa bookmark >}} Interests
 
 -   Political Psychology
@@ -67,19 +65,16 @@ In my research, I rely on quantitative methods with a particular focus on experi
 -   Causal Inference
 :::
 
-::: g-col-6
+::: {.g-col-12 .g-col-md-6}
 ##### {{< fa graduation-cap >}} Education
 
 -   PhD Political Science\
-    [*Aarhus University, Denmark*]{style="color:grey;"}
+    [*Aarhus University, Denmark*]{.text-muted}
 -   MSc Political Science\
-    [*Aarhus University, Denmark*]{style="color:grey;"}
+    [*Aarhus University, Denmark*]{.text-muted}
 -   BA Political Science, Minor in Psychology\
-    [*University of Mannheim, Germany*]{style="color:grey;"}
+    [*University of Mannheim, Germany*]{.text-muted}
 :::
 :::::
 
-<br>  
-
-*Latest update: April 2026*
-:::::::
+[*Latest update: December 2026*]{.small .text-muted}
