@@ -12,7 +12,7 @@ page-layout: full
 about:
   template: trestles
   image-width: 13em
-  image-shape: round
+  image-shape: rounded
   links:
     - icon: envelope
       text: "<span class='visually-hidden'>Email</span>"
